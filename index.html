@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthik &mdash; Computer Science &amp; Engineering Student</title>
+  <meta name="description" content="Portfolio of Karthik, a CSE student specializing in AI, Computer Vision and Machine Learning." />
+
+  <!-- Google Fonts: Space Grotesk (display), Inter (body), JetBrains Mono (labels/tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ Scan-line / grid backdrop (decorative) ============ -->
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="nav-logo-bracket">[</span>KARTHIK<span class="nav-logo-bracket">]</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active-link" data-nav>Home</a>
+        <a href="#about" class="nav-link" data-nav>About</a>
+        <a href="#education" class="nav-link" data-nav>Education</a>
+        <a href="#skills" class="nav-link" data-nav>Skills</a>
+        <a href="#projects" class="nav-link" data-nav>Projects</a>
+        <a href="#certifications" class="nav-link" data-nav>Certifications</a>
+        <a href="#contact" class="nav-link" data-nav>Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+
+        <div class="hero-text">
+          <p class="hero-eyebrow"><span class="dot"></span> class: student &nbsp;|&nbsp; status: available</p>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Karthik</span>
+          </h1>
+
+          <h2 class="hero-typing-line">
+            <span id="typingText"></span><span class="typing-cursor">&nbsp;</span>
+          </h2>
+
+          <p class="hero-desc">
+            CSE undergraduate at NRI University, Vijayawada &mdash; training models,
+            shipping projects, and aiming for a career as a Software Engineer.
+            Python is my language of choice.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+
+          <div class="hero-social">
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:karthik@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <!-- Detection-box framed profile image: nods to Karthik's computer-vision work -->
+          <div class="detection-frame">
+            <span class="corner corner-tl"></span>
+            <span class="corner corner-tr"></span>
+            <span class="corner corner-bl"></span>
+            <span class="corner corner-br"></span>
+            <span class="det-label">subject: karthik.jpg</span>
+            <span class="det-conf">conf&nbsp;0.99</span>
+
+            <div class="hero-image">
+              <img src="https://api.dicebear.com/7.x/notionists/svg?seed=Karthik&backgroundColor=0f1729" alt="Illustrated avatar of Karthik" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span>scroll</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <p class="section-tag">// about</p>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+          <div class="glass-card about-card">
+            <p>
+              I'm a passionate Computer Science and Engineering student with a strong interest in
+              <strong>Python, Artificial Intelligence, Computer Vision, Machine Learning, Web Development,
+              and IoT.</strong> I enjoy turning ideas into working systems &mdash; from detecting forest fires
+              in camera feeds to spotting mosquito breeding grounds before they become a problem.
+            </p>
+            <p>
+              I'm currently based in <strong>Vijayawada, Andhra Pradesh, India</strong>, studying at
+              <strong>NRI University</strong>, and working toward a career as a
+              <strong>Software Engineer</strong>. When I'm not coding, I'm usually reading about the
+              latest research in vision models or tinkering with a new hardware project.
+            </p>
+
+            <div class="about-facts">
+              <div class="about-fact">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Vijayawada, Andhra Pradesh, India</span>
+              </div>
+              <div class="about-fact">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>NRI University</span>
+              </div>
+              <div class="about-fact">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Goal: Software Engineer</span>
+              </div>
+              <div class="about-fact">
+                <i class="fa-brands fa-python"></i>
+                <span>Favorite Language: Python</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card focus-card">
+            <p class="focus-card-heading">Areas of Focus</p>
+            <ul class="focus-list">
+              <li><i class="fa-solid fa-eye"></i> Computer Vision</li>
+              <li><i class="fa-solid fa-brain"></i> Machine Learning</li>
+              <li><i class="fa-solid fa-robot"></i> Artificial Intelligence</li>
+              <li><i class="fa-solid fa-globe"></i> Web Development</li>
+              <li><i class="fa-solid fa-microchip"></i> IoT</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION SECTION ============ -->
+    <section class="section" id="education">
+      <div class="section-inner">
+        <p class="section-tag">// education</p>
+        <h2 class="section-title">Education</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="glass-card timeline-card">
+              <p class="timeline-period">Present</p>
+              <h3>B.Tech &mdash; Computer Science &amp; Engineering</h3>
+              <p class="timeline-place"><i class="fa-solid fa-graduation-cap"></i> NRI University, Vijayawada, Andhra Pradesh</p>
+              <p class="timeline-desc">
+                Focused coursework and self-driven projects in Artificial Intelligence, Machine Learning,
+                Computer Vision and Web Development, alongside strong fundamentals in data structures,
+                algorithms and databases.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section class="section" id="skills">
+      <div class="section-inner">
+        <p class="section-tag">// skills</p>
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-bar-item" data-skill="HTML5" data-level="90">
+            <div class="skill-bar-head">
+              <span><i class="fa-brands fa-html5"></i> HTML5</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+
+          <div class="skill-bar-item" data-skill="CSS3" data-level="85">
+            <div class="skill-bar-head">
+              <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+
+          <div class="skill-bar-item" data-skill="JavaScript" data-level="80">
+            <div class="skill-bar-head">
+              <span><i class="fa-brands fa-js"></i> JavaScript</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+
+          <div class="skill-bar-item" data-skill="Python" data-level="95">
+            <div class="skill-bar-head">
+              <span><i class="fa-brands fa-python"></i> Python</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+
+          <div class="skill-bar-item" data-skill="C" data-level="75">
+            <div class="skill-bar-head">
+              <span><i class="fa-solid fa-code"></i> C</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+
+          <div class="skill-bar-item" data-skill="SQL" data-level="80">
+            <div class="skill-bar-head">
+              <span><i class="fa-solid fa-database"></i> SQL</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+
+          <div class="skill-bar-item" data-skill="Git & GitHub" data-level="85">
+            <div class="skill-bar-head">
+              <span><i class="fa-brands fa-git-alt"></i> Git &amp; GitHub</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+
+          <div class="skill-bar-item" data-skill="OpenCV" data-level="85">
+            <div class="skill-bar-head">
+              <span><i class="fa-solid fa-camera"></i> OpenCV</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+
+          <div class="skill-bar-item" data-skill="YOLOv8" data-level="80">
+            <div class="skill-bar-head">
+              <span><i class="fa-solid fa-crosshairs"></i> YOLOv8</span>
+              <span class="skill-percent">80%</span>
+            </div>
+            <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <p class="section-tag">// projects</p>
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+
+          <article class="glass-card project-card">
+            <div class="project-tag-strip"><span>class: wildfire</span><span>conf 0.94</span></div>
+            <div class="project-icon"><i class="fa-solid fa-fire"></i></div>
+            <h3>Forest Fire Detection System</h3>
+            <p>
+              A computer-vision pipeline that analyzes live and recorded camera feeds to detect
+              early signs of forest fires, aiming to give response teams a critical head start.
+            </p>
+            <div class="project-stack">
+              <span>Python</span><span>OpenCV</span><span>Machine Learning</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card">
+            <div class="project-tag-strip"><span>class: crop</span><span>conf 0.97</span></div>
+            <div class="project-icon"><i class="fa-solid fa-drone"></i></div>
+            <h3>Plant Detection Using YOLOv8 and Drones</h3>
+            <p>
+              A drone-based aerial imaging system that uses a fine-tuned YOLOv8 model to identify
+              and localize plants across large fields, supporting precision agriculture.
+            </p>
+            <div class="project-stack">
+              <span>Python</span><span>YOLOv8</span><span>OpenCV</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </article>
+
+          <article class="glass-card project-card">
+            <div class="project-tag-strip"><span>class: mosquito</span><span>conf 0.91</span></div>
+            <div class="project-icon"><i class="fa-solid fa-mosquito"></i></div>
+            <h3>Smart Mosquito Detection System</h3>
+            <p>
+              An IoT and vision-based system that detects mosquitoes and potential breeding sites
+              in real time, helping flag public health risks before outbreaks spread.
+            </p>
+            <div class="project-stack">
+              <span>Python</span><span>IoT</span><span>Computer Vision</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS SECTION ============ -->
+    <section class="section" id="certifications">
+      <div class="section-inner">
+        <p class="section-tag">// certifications</p>
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="cert-grid">
+          <div class="glass-card cert-card">
+            <i class="fa-solid fa-certificate cert-icon"></i>
+            <h3>Python for Everybody</h3>
+            <p class="cert-issuer">University of Michigan (Coursera)</p>
+          </div>
+
+          <div class="glass-card cert-card">
+            <i class="fa-solid fa-certificate cert-icon"></i>
+            <h3>Machine Learning Foundations</h3>
+            <p class="cert-issuer">Online Certification</p>
+          </div>
+
+          <div class="glass-card cert-card">
+            <i class="fa-solid fa-certificate cert-icon"></i>
+            <h3>Computer Vision with OpenCV</h3>
+            <p class="cert-issuer">Online Certification</p>
+          </div>
+
+          <div class="glass-card cert-card">
+            <i class="fa-solid fa-certificate cert-icon"></i>
+            <h3>Git &amp; GitHub Essentials</h3>
+            <p class="cert-issuer">Online Certification</p>
+          </div>
+        </div>
+        <p class="cert-note">Add your real certificate names, issuers and links here.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <p class="section-tag">// contact</p>
+        <h2 class="section-title">Get In Touch</h2>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info">
+            <p>
+              Have a project in mind, an opportunity to discuss, or just want to talk about
+              computer vision? My inbox is open.
+            </p>
+
+            <div class="contact-detail">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Vijayawada, Andhra Pradesh, India</span>
+            </div>
+            <div class="contact-detail">
+              <i class="fa-solid fa-envelope"></i>
+              <span>karthik@example.com</span>
+            </div>
+            <div class="contact-detail">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>NRI University</span>
+            </div>
+
+            <div class="hero-social contact-social">
+              <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="mailto:karthik@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about your project..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-brand"><span>[</span>KARTHIK<span>]</span></p>
+
+      <div class="hero-social footer-social">
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:karthik@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="footerYear"></span> Karthik. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
